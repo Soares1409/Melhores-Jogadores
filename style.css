@@ -1,0 +1,24 @@
+body{
+    background-color: cornflowerblue;
+    margin: 0%;
+    padding: 0%;
+    height: 100vh;
+}
+div{
+    background: oklch(39.9% 0.146 265.522) ;
+    width: fit-content;
+    padding: 20px;
+    margin-inline: auto;
+    border-radius: 15px;
+    text-align: center;
+   
+}
+
+h1{
+    color: aliceblue;
+    text-align: center;
+    font-family:'Times New Roman', Times, serif;
+
+}
+
+
